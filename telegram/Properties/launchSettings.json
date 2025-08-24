@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "telegram": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
